@@ -4,186 +4,176 @@
 <meta charset="UTF-8">
 <title>Pablo Fey - Photography</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+<div class="page">
 
-<nav>
-<a href="index.html">Home</a>
+<header class="site-header">
+<a class="name" href="index.html">Pablo Fey</a>
+<nav aria-label="Main">
 <a href="work.html">Work</a>
-<a href="photos.html">Photos</a>
+<a href="photos.html" aria-current="page">Photos</a>
 <a href="cv.html">CV</a>
 <a href="contact.html">Contact</a>
 </nav>
+</header>
 
 <main>
 <h1>Photography</h1>
 
-<!-- ====== Adriatic Sea ==========-->
-
-<section>
+<section class="group">
 <h2>Adriatic Sea</h2>
+<div class="gallery">
 
-<div class="photo-grid">
+<figure class="photo-item">
+<button type="button" class="photo-btn" data-full="images/farodellavittoria_full.jpg">
+<img src="images/farodellavittoria_thumb.jpg" alt="View on Faro della Vittoria" loading="lazy">
+</button>
+<figcaption>View on Faro della Vittoria (Barcola), 2026</figcaption>
+</figure>
 
-<div class="photo-item">
-<img src="images/farodellavittoria_thumb.jpg"
-     data-full="images/farodellavittoria_full.jpg"
-     data-caption="View on Faro della Vittoria (Barcola), 2026"
-     alt="View on Faro della Vittoria">
-</div>
-
-<div class="photo-item">
-<img src="images/miramare_thumb.jpg"
-     data-full="images/miramare_full.jpg"
-     data-caption="Castello di Miramar, 2026"
-     alt="Castello di Miramar">
-</div>
+<figure class="photo-item">
+<button type="button" class="photo-btn" data-full="images/miramare_full.jpg">
+<img src="images/miramare_thumb.jpg" alt="Castello di Miramar" loading="lazy">
+</button>
+<figcaption>Castello di Miramar, 2026</figcaption>
+</figure>
 
 </div>
 </section>
 
-<!-- ================= NATURE ================= -->
-
-<section>
+<section class="group">
 <h2>Nature</h2>
+<div class="gallery">
 
-<div class="photo-grid">
+<figure class="photo-item">
+<button type="button" class="photo-btn" data-full="images/Schlossberg_full.jpg">
+<img src="images/Schlossberg_thumb.jpg" alt="Schlossberg Graz" loading="lazy">
+</button>
+<figcaption>Schlossberg (Graz), 2025</figcaption>
+</figure>
 
-<div class="photo-item">
-<img src="images/Schlossberg_thumb.jpg"
-     data-full="images/Schlossberg_full.jpg"
-     data-caption="Schlossberg (Graz), 2025"
-     alt="Schlossberg Graz">
-</div>
-
-<div class="photo-item">
-<img src="images/huelgoat_thumb.jpg"
-     data-full="images/huelgoat_full.jpg"
-     data-caption="Huelgoat (Bretagne), 2025"
-     alt="Huelgoat Bretagne">
-</div>
+<figure class="photo-item">
+<button type="button" class="photo-btn" data-full="images/huelgoat_full.jpg">
+<img src="images/huelgoat_thumb.jpg" alt="Huelgoat Bretagne" loading="lazy">
+</button>
+<figcaption>Huelgoat (Bretagne), 2025</figcaption>
+</figure>
 
 </div>
 </section>
 
-<!-- ================= BIRDS ================= -->
-
-<section>
+<section class="group">
 <h2>Birds</h2>
+<div class="gallery">
 
-<div class="photo-grid">
+<figure class="photo-item">
+<button type="button" class="photo-btn" data-full="images/swan_full.jpg">
+<img src="images/swan_thumb.jpg" alt="Mute Swan" loading="lazy">
+</button>
+<figcaption>Mute Swan, Murauen (Fernitz), 2025</figcaption>
+</figure>
 
-<div class="photo-item">
-<img src="images/swan_thumb.jpg"
-     data-full="images/swan_full.jpg"
-     data-caption="Mute Swan - Murauen (Fernitz), 2025"
-     alt="Mute Swan">
-</div>
+<figure class="photo-item">
+<button type="button" class="photo-btn" data-full="images/blue_tit_full.jpg">
+<img src="images/blue_tit_thumb.jpg" alt="Blue Tit" loading="lazy">
+</button>
+<figcaption>Blue Tit, Kapuzinerberg (Salzburg), 2024</figcaption>
+</figure>
 
-<div class="photo-item">
-<img src="images/blue_tit_thumb.jpg"
-     data-full="images/blue_tit_full.jpg"
-     data-caption="Blue Tit - Kapuzinerberg (Salzburg), 2024"
-     alt="Blue Tit">
-</div>
+<figure class="photo-item">
+<button type="button" class="photo-btn" data-full="images/blackbird_full.jpg">
+<img src="images/blackbird_thumb.jpg" alt="Blackbird" loading="lazy">
+</button>
+<figcaption>Blackbird, Kapuzinerberg (Salzburg), 2024</figcaption>
+</figure>
 
-<div class="photo-item">
-<img src="images/blackbird_thumb.jpg"
-     data-full="images/blackbird_full.jpg"
-     data-caption="Blackbird - Kapuzinerberg (Salzburg), 2024"
-     alt="Blackbird">
-</div>
+<figure class="photo-item">
+<button type="button" class="photo-btn" data-full="images/goldcrest_full.jpg">
+<img src="images/goldcrest_thumb.jpg" alt="Goldcrest" loading="lazy">
+</button>
+<figcaption>Goldcrest, Kapuzinerberg (Salzburg), 2024</figcaption>
+</figure>
 
-<div class="photo-item">
-<img src="images/goldcrest_thumb.jpg"
-     data-full="images/goldcrest_full.jpg"
-     data-caption="Goldcrest - Kapuzinerberg (Salzburg), 2024"
-     alt="Goldcrest">
-</div>
+<figure class="photo-item">
+<button type="button" class="photo-btn" data-full="images/long_tailed_tit_full.jpg">
+<img src="images/long_tailed_tit_thumb.jpg" alt="Long-tailed Tit" loading="lazy">
+</button>
+<figcaption>Long-tailed Tit, Vichten (Luxemburg), 2025</figcaption>
+</figure>
 
-<div class="photo-item">
-<img src="images/long_tailed_tit_thumb.jpg"
-     data-full="images/long_tailed_tit_full.jpg"
-     data-caption="Long-tailed Tit - Vichten (Luxemburg), 2025"
-     alt="Long-tailed Tit">
-</div>
-
-<div class="photo-item">
-<img src="images/northern_gannet_thumb.jpg"
-     data-full="images/northern_gannet_full.jpg"
-     data-caption="Northern Gannet - Île Rouzic (Bretagne), 2025"
-     alt="Northern Gannet">
-</div>
+<figure class="photo-item">
+<button type="button" class="photo-btn" data-full="images/northern_gannet_full.jpg">
+<img src="images/northern_gannet_thumb.jpg" alt="Northern Gannet" loading="lazy">
+</button>
+<figcaption>Northern Gannet, Île Rouzic (Bretagne), 2025</figcaption>
+</figure>
 
 </div>
 </section>
-
 </main>
 
+</div>
 
-
-<!-- ================= LIGHTBOX ================= -->
-
-<div class="lightbox" id="lightbox">
-<span class="close">&times;</span>
-<span class="arrow left">&#10094;</span>
-<img class="lightbox-img">
-<div class="caption"></div>
-<span class="arrow right">&#10095;</span>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+<button type="button" class="lb-btn lb-close" aria-label="Close">&times;</button>
+<button type="button" class="lb-btn lb-prev" aria-label="Previous photo">&lsaquo;</button>
+<figure style="margin:0">
+<img id="lb-img" src="" alt="">
+<figcaption id="lb-caption"></figcaption>
+</figure>
+<button type="button" class="lb-btn lb-next" aria-label="Next photo">&rsaquo;</button>
 </div>
 
 <script>
-const images = document.querySelectorAll(".photo-item img");
+const buttons = Array.from(document.querySelectorAll(".photo-btn"));
 const lightbox = document.getElementById("lightbox");
-const lightboxImg = document.querySelector(".lightbox-img");
-const caption = document.querySelector(".caption");
-const closeBtn = document.querySelector(".close");
-const nextBtn = document.querySelector(".arrow.right");
-const prevBtn = document.querySelector(".arrow.left");
+const lbImg = document.getElementById("lb-img");
+const lbCaption = document.getElementById("lb-caption");
+const closeBtn = document.querySelector(".lb-close");
+const prevBtn = document.querySelector(".lb-prev");
+const nextBtn = document.querySelector(".lb-next");
 
-let currentIndex = 0;
+let current = 0;
 
-function openLightbox(index) {
-  currentIndex = index;
-  updateLightbox();
-  lightbox.classList.add("active");
+function show(index) {
+  current = (index + buttons.length) % buttons.length;
+  const btn = buttons[current];
+  lbImg.src = btn.dataset.full;
+  lbImg.alt = btn.querySelector("img").alt;
+  lbCaption.textContent = btn.closest("figure").querySelector("figcaption").textContent;
 }
 
-function updateLightbox() {
-  const img = images[currentIndex];
-  lightboxImg.src = img.dataset.full;
-  caption.textContent = img.dataset.caption;
+function openLightbox(index) {
+  show(index);
+  lightbox.classList.add("active");
+  closeBtn.focus();
 }
 
 function closeLightbox() {
   lightbox.classList.remove("active");
+  buttons[current].focus();
 }
 
-function nextImage() {
-  currentIndex = (currentIndex + 1) % images.length;
-  updateLightbox();
-}
-
-function prevImage() {
-  currentIndex = (currentIndex - 1 + images.length) % images.length;
-  updateLightbox();
-}
-
-images.forEach((img, index) => {
-  img.addEventListener("click", () => openLightbox(index));
-});
-
+buttons.forEach((btn, i) => btn.addEventListener("click", () => openLightbox(i)));
 closeBtn.addEventListener("click", closeLightbox);
-nextBtn.addEventListener("click", nextImage);
-prevBtn.addEventListener("click", prevImage);
+prevBtn.addEventListener("click", () => show(current - 1));
+nextBtn.addEventListener("click", () => show(current + 1));
+
+// A click on the empty background closes the viewer
+lightbox.addEventListener("click", e => {
+  if (e.target === lightbox) closeLightbox();
+});
 
 document.addEventListener("keydown", e => {
   if (!lightbox.classList.contains("active")) return;
   if (e.key === "Escape") closeLightbox();
-  if (e.key === "ArrowRight") nextImage();
-  if (e.key === "ArrowLeft") prevImage();
+  if (e.key === "ArrowRight") show(current + 1);
+  if (e.key === "ArrowLeft") show(current - 1);
 });
 </script>
 

@@ -1,39 +1,45 @@
-<!-- CV.HTML -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <title>Pablo Fey - CV</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="page">
 
-
-<nav>
-<a href="index.html">Home</a>
+<header class="site-header">
+<a class="name" href="index.html">Pablo Fey</a>
+<nav aria-label="Main">
 <a href="work.html">Work</a>
 <a href="photos.html">Photos</a>
-<a href="cv.html">CV</a>
+<a href="cv.html" aria-current="page">CV</a>
 <a href="contact.html">Contact</a>
 </nav>
-
+</header>
 
 <main>
-<section>
-<h2>Curriculum Vitae</h2>
-<p>
-My full professional background, academic history, and technical certifications are detailed in my CV.
-</p>
+<h1>CV</h1>
 
+<dl class="cv-list">
+<dt>2026 to now</dt>
+<dd>Master's in Computational Social Systems, TU Graz</dd>
+<dt>2025 to now</dt>
+<dd>Master's in Political and Empirical Economics, University of Graz</dd>
+<dt>2020 to 2025</dt>
+<dd>Bachelor's in Philosophy, Politics and Economics, University of Salzburg</dd>
+</dl>
 
-<div class="cta">
-<a href="Resume.pdf" target="_blank">Download CV (English)</a>
-<a href="Lebenslauf.pdf" target="_blank">Download CV (German)</a>
-</div>
-</section>
+<p>I speak Luxembourgish, German, English and French. I work with R, Python and SQL.</p>
+
+<p><a href="Resume.pdf" target="_blank" rel="noopener">CV in English (PDF)</a><br>
+<a href="Lebenslauf.pdf" target="_blank" rel="noopener">Lebenslauf auf Deutsch (PDF)</a></p>
 </main>
 
-
+</div>
 </body>
 </html>
